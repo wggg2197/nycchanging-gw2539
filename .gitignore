@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Sphinx documentation build
+docs/build/
+
+# Package distribution
+dist/
+build/
+*.egg-info/
+
+# Temporary files
+acs_under5.csv
+analysis.ipynb
+
+# API keys and environment variables
+.env
+.env.*
+
+# Mac files
+.DS_Store

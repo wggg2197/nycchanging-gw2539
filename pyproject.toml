@@ -1,0 +1,26 @@
+[project]
+name = "nycchanging-gw2539"
+version = "0.1.0"
+description = "Collect and analyze changing station availability in NYC public restrooms using NYC Open Data and U.S. Census data."
+readme = "README.md"
+license = "MIT"
+authors = [
+    { name = "Ge Wu", email = "gw2539@columbia.edu" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.6.7",
+    "matplotlib>=3.11.2",
+    "pytest>=9.2.0",
+    "sphinx>=9.2.0",
+]
