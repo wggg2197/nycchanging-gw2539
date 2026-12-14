@@ -4,6 +4,12 @@
 **Course:** QMSS G5072 Python  
 **Project Type:** Option B1 – Substantial Data Collection
 
+## Project Links
+
+- [Documentation](https://nycchanging-gw2539.readthedocs.io/en/latest/)
+- [TestPyPI](https://test.pypi.org/project/nycchanging-gw2539/)
+- [GitHub Repository](https://github.com/wggg2197/nycchanging-gw2539)
+
 ## Overview
 
 This package collects and analyzes data on changing station availability
